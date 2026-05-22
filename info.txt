@@ -1,0 +1,2 @@
+NotOne is a real-time expense-splitting Flutter application integrated with Firebase, featuring automated ledger management and group balance tracking for seamless shared expense management.
+It utilizes Riverpod for reactive state management and includes features like PDF statement generation, UPI integration, and a modern glassmorphism-inspired premium UI.
